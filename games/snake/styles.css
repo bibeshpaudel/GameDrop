@@ -1,0 +1,36 @@
+.game-snake {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 8px;
+}
+.game-snake .hud {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+}
+.game-snake canvas {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #0f121a;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+  image-rendering: pixelated;
+}
+.game-snake .stat {
+  font-family: var(--font-mono);
+}
+.game-snake .ctrls {
+  display: flex;
+  gap: 8px;
+}
+@media (max-width: 700px) {
+  .game-snake canvas {
+    aspect-ratio: 4 / 5;
+  }
+}

@@ -1,0 +1,51 @@
+.wordle {
+  display: grid;
+  gap: 10px;
+}
+.wordle .grid {
+  display: grid;
+  gap: 8px;
+  justify-content: center;
+}
+.wordle .row {
+  display: grid;
+  grid-template-columns: repeat(5, 48px);
+  gap: 8px;
+}
+.tile {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  border: 1px solid var(--border);
+  background: #0f121a;
+  text-transform: uppercase;
+}
+.tile.c {
+  background: #6cf06c;
+  border-color: #6cf06c;
+}
+.tile.p {
+  background: #ffd16a;
+  border-color: #ffd16a;
+}
+.tile.w {
+  background: #22252f;
+  color: #6c7280;
+}
+
+.kb {
+  display: grid;
+  gap: 6px;
+}
+.kb .row {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(28px, 1fr));
+  gap: 6px;
+}
+.kb button {
+  padding: 10px;
+  font-weight: 700;
+}

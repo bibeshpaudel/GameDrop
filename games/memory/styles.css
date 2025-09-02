@@ -1,0 +1,49 @@
+.game-memory {
+  display: grid;
+  gap: 10px;
+  grid-template-rows: auto 1fr;
+}
+.mem-toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+}
+.mem-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(4, 1fr);
+}
+.card {
+  position: relative;
+  aspect-ratio: 1/1.2;
+  border-radius: 12px;
+  perspective: 800px;
+}
+.card-inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 260ms ease;
+}
+.card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+.card-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  backface-visibility: hidden;
+  background: linear-gradient(180deg, #0f121a, #0a0d13);
+  font-size: 28px;
+}
+.card-face.back {
+  transform: rotateY(180deg);
+}

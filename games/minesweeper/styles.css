@@ -1,0 +1,73 @@
+.game-mines {
+  display: grid;
+  gap: 10px;
+  grid-template-rows: auto 1fr;
+}
+.game-mines .toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+}
+.board {
+  display: grid;
+  place-content: center;
+  width: 100%;
+}
+.board .row {
+  display: flex;
+}
+.cell {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: linear-gradient(180deg, #0f121a, #0a0d13);
+  cursor: pointer;
+  user-select: none;
+  transition: filter 0.06s ease;
+}
+.cell.revealed {
+  background: #101625;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+.cell.mine {
+  background: #3c1118;
+}
+.cell.flag::after {
+  content: "🚩";
+}
+.cell.revealed.mine::after {
+  content: "💣";
+}
+.cell.n1 {
+  color: #45c0ff;
+}
+.cell.n2 {
+  color: #6cf06c;
+}
+.cell.n3 {
+  color: #ffd16a;
+}
+.cell.n4 {
+  color: #ff5c7a;
+}
+.cell.n5 {
+  color: #c87dff;
+}
+.cell.n6 {
+  color: #5cffab;
+}
+.cell.n7 {
+  color: #a0a3ad;
+}
+.cell.n8 {
+  color: #ffffff;
+}

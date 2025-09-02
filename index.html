@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>GameDrop</title>
+    <meta name="description" content="A retro-modern browser-based games portal that works offline." />
+    <meta name="theme-color" content="#0f0f17" />
+    <link rel="icon" href="/assets/images/favicon.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/images/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="stylesheet" href="/styles/main.css" />
+</head>
+
+<body>
+    <header class="app-header">
+        <div class="brand">
+            <div class="logo">🕹️</div>
+            <div class="title">
+                <h1 id="app-title">GameDrop</h1>
+                <p class="subtitle" data-i18n="app.tagline">Play classics with a modern twist — offline ready.</p>
+            </div>
+        </div>
+        <div class="header-actions"> <button id="installBtn" class="btn ghost" data-i18n="app.install"
+                aria-label="Install App">Install</button>
+            <div class="toggle-group"> <button id="soundToggle" class="btn icon" aria-label="Mute/Unmute"
+                    title="Toggle sound"> <span class="icon-sound on">🔊</span> <span class="icon-sound off">🔇</span>
+                </button> <button id="themeToggle" class="btn icon" aria-label="Toggle theme"
+                    title="Toggle theme">🌓</button> </div> <select id="langSelect" class="select">
+                <option value="en">EN</option>
+            </select> <button id="profileBtn" class="btn" data-i18n="app.profile">Profile</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="grid" id="gameGrid" aria-live="polite"></section>
+    </main>
+
+    <footer class="app-footer">
+        <span>&copy; <span id="year"></span> GameDrop. <span
+                data-i18n="app.offlineReady">Offline-ready.</span></span>
+        <span class="dot">•</span>
+        <button id="clearDataBtn" class="btn link danger" data-i18n="app.clearData">Clear Data</button>
+    </footer>
+
+    <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+
+    <script type="module">
+        import { initApp } from '/js/main.js';
+        initApp();
+    </script>
+
+</body>
+</html>

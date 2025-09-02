@@ -1,0 +1,48 @@
+.game-hang {
+  display: grid;
+  gap: 10px;
+  grid-template-rows: auto 1fr;
+}
+.hud {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+}
+.stage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.figure {
+  background: linear-gradient(180deg, #0f121a, #0a0d13);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  min-height: 220px;
+  position: relative;
+}
+.word {
+  display: flex;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+.kb {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 6px;
+}
+.kb button {
+  padding: 8px;
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+.msg {
+  color: var(--muted);
+}
